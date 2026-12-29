@@ -1,0 +1,45 @@
+# --- Study data: never commit -------------------------------------------------
+# Site results (aggregate AND patient-level) and everything derived from them.
+output/
+result/
+collected/
+merged/
+local_only/
+*.csv
+*.rds
+*.RData
+*.rda
+*.sqlite
+*.duckdb
+
+# Figures produced from study data
+*.png
+*.pdf
+
+# JDBC drivers and local connection settings
+*.jar
+.Renviron
+.env
+
+# --- R / RStudio --------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.RDataTmp
+renv/library/
+renv/staging/
+
+# --- Python -------------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+
+# --- Editors / OS -------------------------------------------------------------
+*.bak
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Legacy site results used by extras/legacy_reanalysis (patient-level)
+legacy_results/
